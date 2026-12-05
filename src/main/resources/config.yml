@@ -1,0 +1,2 @@
+# Co ile minut zapisywać listę postawionych bloków (zapis dzieje się też przy wyłączaniu serwera)
+autosave-minutes: 5

@@ -1,0 +1,16 @@
+name: NemoStrefy
+main: pl.strefy.StrefyPlugin
+version: 1.0.0
+api-version: '1.21'
+softdepend: [NemoGeneratory]
+commands:
+  astrefy:
+    description: Panel admina stref budowania
+    usage: /astrefy [wand|create <nazwa>|clear <nazwa>]
+    permission: nemostrefy.admin
+permissions:
+  nemostrefy.admin:
+    default: op
+  nemostrefy.bypass:
+    description: Omija ochronę stref (działa tylko w trybie kreatywnym)
+    default: op
